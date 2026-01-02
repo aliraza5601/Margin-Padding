@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*{
+    background-color: #e91010;
+}
+
+#divopen{
+    background-color: white;
+    height: 1200px;
+    margin: 80px 110px 80px 110px;
+    padding: 50px ;
+    border-width: 3px;
+    border-style: solid;
+    border-color: black;
+}
+#first{
+    background-color: black;
+    color: white;
+    display: inline-block;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+    word-spacing: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    box-shadow: 3px 3px 3px gray ;
+    
+}
+
+h1{
+   font-family: "Playfair Display", serif;
+   background-color: white;
+   text-align: center;
+   font-weight: bolder;
+   font-size: 80px;
+   margin-top: 20px;
+   margin-bottom: 10px;
+}
+
+p{
+    background-color: white;
+    font-weight: bolder;
+    text-align: justify;
+    margin: 0px 40px 30px 40px;
+}
+#second{
+    width: 750px;
+    height: 400px;
+    display: block;
+    margin: 0 auto;
+}
+
+#divunder{
+    background-color: white;
+    margin: 20px 20px 20px 20px;
+}
+#firstfi{
+    display: inline-block;
+    background-color: white;
+}
+#firstimg{
+    display: inline-block;
+    width: 300px;
+    margin: 0 auto;
+}
+#firsttx{
+    background-color: white;
+}
+#secondfi{
+    display: inline-block; 
+    background-color: white;
+}
+#secondimg{
+    width: 300px;
+    height: 190px;
+    margin: 0 auto;
+}
+#secondtx{
+    background-color: white; 
+}
+#thirdfi{
+    background-color: white;
+    display: inline-block;
+}
+#thirdimg{
+    width: 300px;
+    height: 190px;
+    display: inline-block;
+    margin: 0 auto;
+}
+#thirdtx{
+    background-color: white;
+}
+#divunder2{
+    background-color: white;
+    margin: 20px 20px 20px 20px;
+}
+#fourthfi{
+    background-color: white;
+    display: inline-block;
+}
+#fourthimg{
+    width: 300px;
+    height: 190px;
+    margin-left: 240px;
+    display: inline-block;
+    margin: 0 auto;
+}
+#fourthtx{
+    background-color: white;
+
+}
+#fivefi{
+    display: inline-block;
+    background-color: white;
+}
+#fiveimg{
+    width: 300px;
+    height: 190px;
+    display: 0 auto;
+}
+#fivetx{
+    background-color: white;
+}
+#sixfi{
+    background-color: white;
+    display: inline-block;
+}
+#siximg{
+    width: 300px;
+    height: 190px;
+    display: 0 auto;
+}
+#sixtx{
+    background-color: white;
+}
+#firstimg,#secondimg,#thirdimg,#fourthimg,#fiveimg,#siximg{
+    margin: 0 auto;
+}
+/* #ali{
+
+}
+ #sarim{
+    display: inline-block;
+}
+#alli{
+    display: inline-block;
+    background-color: white;
+}
+#sarim1{
+    display: inline-block;
+    background-color: white;
+}
+#sarim2{
+    background-color: white;
+} */
